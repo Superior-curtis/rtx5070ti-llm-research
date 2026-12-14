@@ -18,6 +18,16 @@
 
 ---
 
+## December 2026 — Beyond 16GB II
+
+[**Read the new research article**](december-2026/ARTICLE.md) · [Data and methodology](december-2026/README.md) · [References](december-2026/REFERENCES.md)
+
+![December research overview](december-2026/figures/overview.svg)
+
+The December 10 Basalt fixtures processed 1,016,081 new input tokens with zero prefix reuse; NVFP4 recorded 96.69 s to first token and 258.9 tok/s on a separate short conversation fixture. The structured-output peak of 707.7 tok/s is workload-specific, not a universal rate. The new release includes 160 anonymized matched cases, five CSV tables, four figures, and a verification script. Correctness-only outcomes were 93/147 (MXFP8) and 94/147 (NVFP4); thirteen coding rows measure syntax only. All speed fixtures were unreplicated. See the article for limitations.
+
+---
+
 ## Abstract
 
 Can a single consumer GPU with 16 GB of VRAM support high-speed local language-model inference while preserving useful reasoning quality and accommodating unusually long input sequences? This project explores that question through a series of local experiments covering quantization, speculative decoding, KV-cache memory management, long-context retrieval, coding agents, and serving infrastructure.
