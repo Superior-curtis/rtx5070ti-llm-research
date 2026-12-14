@@ -1,0 +1,161 @@
+pair_id,section,metric,mxfp8,nvfp4
+1,AIME 2026,correct,1,1
+2,AIME 2026,correct,1,0
+3,AIME 2026,correct,1,1
+4,AIME 2026,correct,1,1
+5,AIME 2026,correct,0,0
+6,AIME 2026,correct,0,0
+7,AIME 2026,correct,1,0
+8,AIME 2026,correct,1,1
+9,AIME 2026,correct,1,1
+10,AIME 2026,correct,1,1
+11,AIME 2026,correct,0,1
+12,AIME 2026,correct,1,1
+13,AIME 2026,correct,1,1
+14,AIME 2026,correct,1,1
+15,AIME 2026,correct,1,1
+16,AIME 2026,correct,0,0
+17,AIME 2026,correct,1,1
+18,AIME 2026,correct,1,1
+19,AIME 2026,correct,1,1
+20,AIME 2026,correct,0,0
+21,ARC-AGI-1,correct,0,0
+22,ARC-AGI-1,correct,0,0
+23,ARC-AGI-1,correct,0,0
+24,ARC-AGI-1,correct,0,0
+25,ARC-AGI-1,correct,0,0
+26,ARC-AGI-1,correct,0,0
+27,ARC-AGI-1,correct,0,0
+28,ARC-AGI-1,correct,0,0
+29,ARC-AGI-1,correct,0,0
+30,ARC-AGI-1,correct,0,0
+31,ARC-AGI-1,correct,0,0
+32,ARC-AGI-1,correct,0,0
+33,ARC-AGI-1,correct,0,0
+34,ARC-AGI-1,correct,0,0
+35,ARC-AGI-1,correct,0,0
+36,ARC-AGI-1,correct,0,0
+37,ARC-AGI-1,correct,0,0
+38,ARC-AGI-1,correct,0,0
+39,ARC-AGI-1,correct,1,1
+40,ARC-AGI-1,correct,0,0
+41,ARC-AGI-2 public pass@1,correct,0,0
+42,ARC-AGI-2 public pass@1,correct,0,0
+43,ARC-AGI-2 public pass@1,correct,0,0
+44,ARC-AGI-2 public pass@1,correct,0,0
+45,ARC-AGI-2 public pass@1,correct,0,0
+46,ARC-AGI-2 public pass@1,correct,0,0
+47,ARC-AGI-2 public pass@1,correct,0,0
+48,ARC-AGI-2 public pass@1,correct,0,0
+49,ARC-AGI-2 public pass@1,correct,0,0
+50,ARC-AGI-2 public pass@1,correct,0,0
+51,ARC-AGI-2 public pass@1,correct,0,0
+52,ARC-AGI-2 public pass@1,correct,0,0
+53,ARC-AGI-2 public pass@1,correct,0,0
+54,ARC-AGI-2 public pass@1,correct,0,0
+55,ARC-AGI-2 public pass@1,correct,0,0
+56,ARC-AGI-2 public pass@1,correct,0,0
+57,ARC-AGI-2 public pass@1,correct,0,0
+58,ARC-AGI-2 public pass@1,correct,0,0
+59,BBH date_understanding,correct,1,1
+60,BBH date_understanding,correct,1,1
+61,BBH date_understanding,correct,1,1
+62,BBH date_understanding,correct,1,1
+63,BBH date_understanding,correct,1,1
+64,BBH date_understanding,correct,1,1
+65,BBH date_understanding,correct,1,1
+66,BBH date_understanding,correct,1,1
+67,BBH date_understanding,correct,1,1
+68,BBH date_understanding,correct,1,1
+69,BBH date_understanding,correct,1,1
+70,BBH dyck_languages,correct,0,1
+71,BBH dyck_languages,correct,1,1
+72,BBH dyck_languages,correct,0,0
+73,BBH dyck_languages,correct,1,0
+74,BBH dyck_languages,correct,0,1
+75,BBH dyck_languages,correct,0,0
+76,BBH dyck_languages,correct,0,0
+77,BBH dyck_languages,correct,1,1
+78,BBH dyck_languages,correct,0,0
+79,BBH dyck_languages,correct,1,1
+80,BBH dyck_languages,correct,0,0
+81,BBH dyck_languages,correct,1,0
+82,BBH logical_deduction_seven_objects,correct,1,1
+83,BBH logical_deduction_seven_objects,correct,1,1
+84,BBH logical_deduction_seven_objects,correct,1,1
+85,BBH logical_deduction_seven_objects,correct,1,1
+86,BBH logical_deduction_seven_objects,correct,1,1
+87,BBH logical_deduction_seven_objects,correct,1,1
+88,BBH logical_deduction_seven_objects,correct,1,1
+89,BBH logical_deduction_seven_objects,correct,1,1
+90,BBH logical_deduction_seven_objects,correct,1,1
+91,BBH logical_deduction_seven_objects,correct,1,1
+92,BBH logical_deduction_seven_objects,correct,1,1
+93,BBH logical_deduction_seven_objects,correct,1,1
+94,BBH multistep_arithmetic_two,correct,1,1
+95,BBH multistep_arithmetic_two,correct,1,1
+96,BBH multistep_arithmetic_two,correct,1,1
+97,BBH multistep_arithmetic_two,correct,1,1
+98,BBH multistep_arithmetic_two,correct,1,1
+99,BBH multistep_arithmetic_two,correct,1,1
+100,BBH multistep_arithmetic_two,correct,1,1
+101,BBH multistep_arithmetic_two,correct,1,1
+102,BBH multistep_arithmetic_two,correct,1,1
+103,BBH multistep_arithmetic_two,correct,1,1
+104,BBH multistep_arithmetic_two,correct,1,1
+105,BBH multistep_arithmetic_two,correct,1,1
+106,BBH tracking_shuffled_objects_seven_objects,correct,1,1
+107,BBH tracking_shuffled_objects_seven_objects,correct,1,1
+108,BBH tracking_shuffled_objects_seven_objects,correct,0,1
+109,BBH tracking_shuffled_objects_seven_objects,correct,1,1
+110,BBH tracking_shuffled_objects_seven_objects,correct,1,1
+111,BBH tracking_shuffled_objects_seven_objects,correct,1,1
+112,BBH tracking_shuffled_objects_seven_objects,correct,0,1
+113,BBH tracking_shuffled_objects_seven_objects,correct,1,1
+114,BBH tracking_shuffled_objects_seven_objects,correct,1,1
+115,BBH tracking_shuffled_objects_seven_objects,correct,1,1
+116,BBH tracking_shuffled_objects_seven_objects,correct,1,1
+117,BBH tracking_shuffled_objects_seven_objects,correct,1,1
+118,BBH word_sorting,correct,1,1
+119,BBH word_sorting,correct,1,0
+120,BBH word_sorting,correct,1,1
+121,BBH word_sorting,correct,0,1
+122,BBH word_sorting,correct,1,1
+123,BBH word_sorting,correct,1,1
+124,BBH word_sorting,correct,0,1
+125,BBH word_sorting,correct,1,0
+126,BBH word_sorting,correct,1,1
+127,BBH word_sorting,correct,1,1
+128,BBH word_sorting,correct,1,0
+129,BBH word_sorting,correct,1,1
+130,GPQA Diamond physics,correct,1,1
+131,GPQA Diamond physics,correct,1,1
+132,GPQA Diamond physics,correct,1,1
+133,GPQA Diamond physics,correct,1,1
+134,GPQA Diamond physics,correct,1,1
+135,GPQA Diamond physics,correct,1,1
+136,GPQA Diamond physics,correct,1,1
+137,GPQA Diamond physics,correct,1,1
+138,GPQA Diamond physics,correct,1,1
+139,GPQA Diamond physics,correct,1,1
+140,GPQA Diamond physics,correct,1,1
+141,GPQA Diamond physics,correct,1,1
+142,GPQA Diamond physics,correct,1,1
+143,GPQA Diamond physics,correct,0,1
+144,GPQA Diamond physics,correct,1,1
+145,GPQA Diamond physics,correct,1,1
+146,GPQA Diamond physics,correct,1,1
+147,GPQA Diamond physics,correct,1,1
+148,LiveCodeBench Hard generation,syntax_valid,1,1
+149,LiveCodeBench Hard generation,syntax_valid,1,1
+150,LiveCodeBench Hard generation,syntax_valid,1,1
+151,LiveCodeBench Hard generation,syntax_valid,1,1
+152,LiveCodeBench Hard generation,syntax_valid,1,0
+153,LiveCodeBench Hard generation,syntax_valid,1,1
+154,LiveCodeBench Hard generation,syntax_valid,1,1
+155,LiveCodeBench Hard generation,syntax_valid,1,1
+156,LiveCodeBench Hard generation,syntax_valid,1,1
+157,LiveCodeBench Hard generation,syntax_valid,1,1
+158,LiveCodeBench Hard generation,syntax_valid,1,1
+159,LiveCodeBench Hard generation,syntax_valid,1,1
+160,LiveCodeBench Hard generation,syntax_valid,1,1
