@@ -13,7 +13,7 @@
   <img alt="Research: experimental" src="https://img.shields.io/badge/Research-Experimental-64748B">
 </p>
 <p align="center">
-  <a href="README.zh-TW.md">繁體中文</a> · <a href="METHODOLOGY.md">Methodology</a> · <a href="benchmarks.csv">Benchmark CSV</a> · <a href="data/context-trials.csv">Context trials</a> · <a href="https://huggingface.co/datasets/Whatever0625/rtx5070ti-llm-benchmarks">Hugging Face (dataset pending upload)</a>
+  <a href="README.zh-TW.md">繁體中文</a> · <a href="METHODOLOGY.md">Methodology</a> · <a href="benchmarks.csv">Benchmark CSV</a> · <a href="data/context-trials.csv">Context trials</a> · <a href="https://huggingface.co/datasets/Whatever0625/rtx5070ti-llm-benchmarks">Hugging Face benchmark dataset</a>
 </p>
 
 ---
