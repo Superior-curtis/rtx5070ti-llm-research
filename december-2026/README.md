@@ -1,6 +1,6 @@
 # December 2026 benchmark release
 
-[Read the article](ARTICLE.md) · [References](REFERENCES.md) · [Hugging Face (mirror pending)](https://huggingface.co/datasets/Whatever0625/rtx5070ti-llm-benchmarks)
+[Read the article](ARTICLE.md) · [References](REFERENCES.md) · [Hugging Face benchmark dataset](https://huggingface.co/datasets/Whatever0625/rtx5070ti-llm-benchmarks)
 
 ![Overview](figures/overview.svg)
 
