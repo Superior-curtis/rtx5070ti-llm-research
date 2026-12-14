@@ -1,0 +1,12 @@
+section,n,mxfp8_success,nvfp4_success,mxfp8_only,nvfp4_only,metric
+AIME 2026,20,15,14,2,1,correct
+ARC-AGI-1,20,1,1,0,0,correct
+ARC-AGI-2 public pass@1,18,0,0,0,0,correct
+BBH date_understanding,11,11,11,0,0,correct
+BBH dyck_languages,12,5,5,2,2,correct
+BBH logical_deduction_seven_objects,12,12,12,0,0,correct
+BBH multistep_arithmetic_two,12,12,12,0,0,correct
+BBH tracking_shuffled_objects_seven_objects,12,10,12,0,2,correct
+BBH word_sorting,12,10,9,3,2,correct
+GPQA Diamond physics,18,17,18,0,1,correct
+LiveCodeBench Hard generation,13,13,12,1,0,syntax_valid
