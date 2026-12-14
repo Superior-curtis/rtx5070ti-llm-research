@@ -119,7 +119,7 @@ I used to think the limiting number was 16 GB. It is more complicated than that.
 ## Data and reproducibility
 
 - [December experiment data and technical notes](https://github.com/Superior-curtis/rtx5070ti-llm-research/blob/main/december-2026/README.md)
-- [Hugging Face dataset landing page (mirror pending)](https://huggingface.co/datasets/Whatever0625/rtx5070ti-llm-benchmarks)
+- [Hugging Face benchmark dataset](https://huggingface.co/datasets/Whatever0625/rtx5070ti-llm-benchmarks)
 - [November research and reference benchmark](https://github.com/Superior-curtis/rtx5070ti-llm-research)
 - [References and primary-record provenance](https://github.com/Superior-curtis/rtx5070ti-llm-research/blob/main/december-2026/REFERENCES.md)
 
